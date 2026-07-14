@@ -18,17 +18,35 @@ Ask your agent things like:
 ## Install in Codex (plugin)
 
 1. Clone this repository (or point Codex at it, if your Codex version supports installing plugins from a repo URL).
-2. Open `inquira/.mcp.json` and replace `YOUR_INQUIRA_API_KEY` with your API key.
+2. Open `inquira/.mcp.json` and replace `YOUR_INQUIRA_API_KEY` with your API key. (The plugin manifest keeps the key in this file — treat your local copy as private and never commit it. For a keyless config, use the plain-MCP install below.)
 3. Install the plugin folder `./inquira` in Codex.
 
 ## Install in Codex (plain MCP, no plugin)
 
-Add to `~/.codex/config.toml` (or a project-scoped `.codex/config.toml`):
+**1. Save your API key as an environment variable** — this keeps it out of config files and chat logs:
+
+```powershell
+# Windows (PowerShell) — then restart your terminal:
+setx INQUIRA_API_KEY "sk-inquira-xxxxxxxxxxxxxxxx"
+```
+
+```bash
+# macOS / Linux — add to your shell profile:
+export INQUIRA_API_KEY="sk-inquira-xxxxxxxxxxxxxxxx"
+```
+
+**2. Add to `~/.codex/config.toml`** (or a project-scoped `.codex/config.toml`), then restart Codex:
 
 ```toml
 [mcp_servers.inquira]
 url = "https://getinquira.com/api/mcp"
-http_headers = { Authorization = "Bearer YOUR_INQUIRA_API_KEY" }
+bearer_token_env_var = "INQUIRA_API_KEY"
+```
+
+If your Codex version doesn't support `bearer_token_env_var`, fall back to an inline header (less safe — the key lives in the config file):
+
+```toml
+http_headers = { Authorization = "Bearer sk-inquira-..." }
 ```
 
 ## Install in Claude Desktop / Cursor
