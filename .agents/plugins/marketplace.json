@@ -1,0 +1,19 @@
+{
+  "name": "inquira",
+  "interface": {
+    "displayName": "Inquira"
+  },
+  "plugins": [
+    {
+      "name": "inquira",
+      "source": {
+        "source": "local",
+        "path": "./inquira"
+      },
+      "policy": {
+        "installation": "AVAILABLE"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

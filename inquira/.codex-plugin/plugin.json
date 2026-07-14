@@ -1,0 +1,47 @@
+{
+  "name": "inquira",
+  "version": "0.1.0",
+  "description": "Inquira plugin for AI-powered survey creation, response collection, and analysis reports from Codex and other MCP-compatible agents.",
+  "author": {
+    "name": "Inquira",
+    "email": "bayar.hwasaii@gmail.com",
+    "url": "https://getinquira.com"
+  },
+  "homepage": "https://getinquira.com",
+  "repository": "https://github.com/BayarBH/inquira-agent-plugin.git",
+  "license": "MIT",
+  "keywords": [
+    "inquira",
+    "survey",
+    "surveys",
+    "questionnaire",
+    "nps",
+    "research",
+    "feedback",
+    "responses",
+    "analysis",
+    "reports",
+    "codex",
+    "mcp"
+  ],
+  "mcpServers": "./.mcp.json",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Inquira",
+    "shortDescription": "Create, publish, and analyze surveys with Inquira from Codex",
+    "longDescription": "Workflow skills and MCP server configuration for routing survey work to Inquira: generating professional surveys from a research goal with AI, publishing them, retrieving shareable links, listing surveys, collecting responses, and generating AI analysis reports with executive summaries, key metrics, insights, and action recommendations.",
+    "developerName": "Inquira",
+    "category": "Productivity",
+    "capabilities": ["Read", "Write"],
+    "websiteURL": "https://getinquira.com",
+    "defaultPrompt": [
+      "Create a customer satisfaction survey and publish it",
+      "Create a 10-question NPS survey in Japanese and give me the link",
+      "Show me the responses for my latest survey",
+      "Generate an AI analysis report for my survey"
+    ],
+    "brandColor": "#6366f1",
+    "composerIcon": "./assets/logo.png",
+    "logo": "./assets/logo.png"
+  }
+}

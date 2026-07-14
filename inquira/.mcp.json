@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "inquira": {
+      "url": "https://getinquira.com/api/mcp",
+      "http_headers": {
+        "Authorization": "Bearer YOUR_INQUIRA_API_KEY"
+      }
+    }
+  }
+}
